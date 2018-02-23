@@ -20,45 +20,47 @@ The following are the screenshots of the pages, code and outputs of successful l
 
 02 Register Page
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/02%20Register%20Page.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/02%20Register%20Page.png)
 
 03 Signin Page
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/03%20Signin%20Page.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/03%20Signin%20Page.png)
 
 04 Home Page HTML code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Home%20HTML%20code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Home%20HTML%20code.png)
 
 05 Home Page ts Code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Home%20Page%20ts%20code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Home%20Page%20ts%20code.png)
 
 
 06 Signin page ts code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Login%20page%20HTML%20code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Login%20page%20HTML%20code.png)
+
 
 07 SignIn page HTML code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Login%20Page%20ts%20code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Login%20Page%20ts%20code.png)
 
 08 Register Page HTML code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Page%20HTML%20code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Page%20HTML%20code.png)
 
 09 Register Page ts Code
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Page%20ts%20Code.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Page%20ts%20Code.png)
 
 10 Node cmd Run 
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Node%20CMD%20Run.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Node%20CMD%20Run.png)
 
 11 Registration Successful
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Successful.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/Register%20Successful.png)
+
 
 12 signin successful
 
-![]https://github.com/sai-kolla/icp6/blob/master/Documentation/SignIN%20successful.png
+![](https://github.com/sai-kolla/icp6/blob/master/Documentation/SignIN%20successful.png)
