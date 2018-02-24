@@ -1,6 +1,6 @@
 ******Harish Chandra Jyoshi ******
 
-****Class ID 18****
+****Class ID  9****
 
 ****Team 8_2****
 
@@ -10,7 +10,7 @@ Wiki Link:https://github.com/Harish-Chandra95/icp-6/wiki/Icp-6
 
 ******Sai Nagarjuna Kolla******
 
-***class id: 9****
+***class id: 18****
 
 ****team id: 8_2*****
  
