@@ -1,8 +1,19 @@
-****Sai Nagarjuna Kolla****
+******Harish Chandra Jyoshi ******
 
-****Class ID 12****
+****Class ID 18****
 
 ****Team 8_2****
+
+Wiki Link:https://github.com/Harish-Chandra95/icp-6/wiki/Icp-6
+
+
+
+******Sai Nagarjuna Kolla******
+
+***class id: 9****
+
+****team id: 8_2*****
+ 
 
 Created a ionic project using the Node Command Prompt using various Commands.
 
